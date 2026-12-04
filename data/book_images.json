@@ -78333,6 +78333,66 @@
       "bytes": 48597,
       "materialTitle": "100발 100중 기출문제집 최종점검 1학기 전과정 중1 영어 천재 소영순 (2026년용)",
       "verifiedAt": "2026-11-28T01:23:41.566Z"
+    },
+    "IH-ENG-24077": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-24077.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791143604873C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791143604873",
+      "materialTitle": "EBS 수능개념 김용지의 용~한마리 영어듣기 Basic(2027)(2028 수능대비)",
+      "publisher": "한국교육방송공사(EBSi)",
+      "bytes": 29570
+    },
+    "IH-ENG-24219": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-24219.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791175633896C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791175633896",
+      "materialTitle": "마더텅 무빙워드 중등영단어 3800+",
+      "publisher": "마더텅",
+      "bytes": 28273
+    },
+    "IH-ENG-24304": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-24304.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788900494983C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788900494983",
+      "materialTitle": "특급내신템 교과서 완성편 (윤정미) 중학영어 3-1(2027)",
+      "publisher": "동아출판",
+      "bytes": 34005
+    },
+    "IH-ENG-24685": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-24685.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791176497503C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791176497503",
+      "materialTitle": "유희태 전공영어 영미문학 2: 영미소설의 이해",
+      "publisher": "",
+      "bytes": 39759
+    },
+    "IH-ENG-24886": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-24886.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788992835206C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788992835206",
+      "materialTitle": "AI영어문형연습",
+      "publisher": "",
+      "bytes": 17715
+    },
+    "IH-ALADIN-9791165759278": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9791165759278.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202508/9791165759278C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791165759278",
+      "bytes": 47361,
+      "materialTitle": "100발 100중 기출문제집 2학기 기말고사 중3 영어 동아 윤정미 (2026년용)",
+      "verifiedAt": "2026-12-04T08:18:58.300Z"
     }
   }
 }
