@@ -78393,6 +78393,106 @@
       "bytes": 47361,
       "materialTitle": "100발 100중 기출문제집 2학기 기말고사 중3 영어 동아 윤정미 (2026년용)",
       "verifiedAt": "2026-12-04T08:18:58.300Z"
+    },
+    "IH-ENG-24890": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-24890.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791143603425C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791143603425",
+      "materialTitle": "EBS 올림포스 영어독해 기본1(리커버 한정판)",
+      "publisher": "EBS한국교육방송공사",
+      "bytes": 42805
+    },
+    "IH-ENG-24891": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-24891.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791143603432C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791143603432",
+      "materialTitle": "EBS 올림포스 영어독해 기본2(리커버 한정판)",
+      "publisher": "EBS한국교육방송공사",
+      "bytes": 46157
+    },
+    "IH-ENG-25063": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-25063.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202611/9788901301136C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788901301136",
+      "materialTitle": "빨모쌤의 영어회화 기초표현 100",
+      "publisher": "웅진지식하우스",
+      "bytes": 78784
+    },
+    "IH-ENG-25064": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-25064.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791123086422C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791123086422",
+      "materialTitle": "원어민과 함께하는 비즈니스 영어 회화",
+      "publisher": "시원스쿨닷컴",
+      "bytes": 59529
+    },
+    "IH-ENG-25072": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-25072.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788900495027C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788900495027",
+      "materialTitle": "특급내신템 교과서 영단어편 중학 3학년",
+      "publisher": "동아출판",
+      "bytes": 30846
+    },
+    "IH-ENG-25452": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-25452.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791129719300C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791129719300",
+      "materialTitle": "메가 보카 수능 필수 1",
+      "publisher": "메가스터디북스",
+      "bytes": 38637
+    },
+    "IH-ENG-25453": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-25453.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791129719287C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791129719287",
+      "materialTitle": "메가 보카 중학 필수 1: 어휘+개념 마스터",
+      "publisher": "메가스터디북스",
+      "bytes": 42624
+    },
+    "IH-ENG-25535": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-25535.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791173562280C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791173562280",
+      "materialTitle": "2028 조셉신 THE 영미문학 EDGE",
+      "publisher": "",
+      "bytes": 32553
+    },
+    "IH-ENG-25642": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-25642.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788978017671C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788978017671",
+      "materialTitle": "AI시대의 응용언어학",
+      "publisher": "",
+      "bytes": 64587
+    },
+    "IH-ALADIN-9791125348283": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9791125348283.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202411/9791125348283C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791125348283",
+      "bytes": 49205,
+      "materialTitle": "달곰한 LITERACY Reading Level 2",
+      "verifiedAt": "2026-12-10T06:23:29.040Z"
     }
   }
 }
