@@ -78493,6 +78493,56 @@
       "bytes": 49205,
       "materialTitle": "달곰한 LITERACY Reading Level 2",
       "verifiedAt": "2026-12-10T06:23:29.040Z"
+    },
+    "IH-ENG-26271": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26271.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791173842108C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791173842108",
+      "materialTitle": "2028 중등임용 전공영어 남선우 영어학 This is Teacher’s Grammar",
+      "publisher": "",
+      "bytes": 34319
+    },
+    "IH-ENG-26304": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26304.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202407/9791160575170C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791160575170",
+      "materialTitle": "영어는 인도 사람처럼",
+      "publisher": "로그인",
+      "bytes": 50291
+    },
+    "IH-ENG-26387": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26387.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791143425508C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791143425508",
+      "materialTitle": "시대에듀 A+ 독학사 영어영문학과 2·4단계 19세기 영미소설+무료특강",
+      "publisher": "",
+      "bytes": 41865
+    },
+    "IH-ENG-26434": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26434.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791173842092C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791173842092",
+      "materialTitle": "2028 TEACHING ENGLISH 권영주 영어교육론",
+      "publisher": "",
+      "bytes": 33367
+    },
+    "IH-ALADIN-9788968984143": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9788968984143.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202512/9788968984143C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788968984143",
+      "bytes": 62836,
+      "materialTitle": "리얼 오리지널 6·9·수능 평가원 5개년 기출 모의고사 15+3회 영어 영역 (2026년) - 2027 수능 파이널 모의고사 PDF 3회",
+      "verifiedAt": "2026-12-17T16:07:24.967Z"
     }
   }
 }
