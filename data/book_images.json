@@ -78543,6 +78543,96 @@
       "bytes": 62836,
       "materialTitle": "리얼 오리지널 6·9·수능 평가원 5개년 기출 모의고사 15+3회 영어 영역 (2026년) - 2027 수능 파이널 모의고사 PDF 3회",
       "verifiedAt": "2026-12-17T16:07:24.967Z"
+    },
+    "IH-ENG-26438": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26438.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791143604187C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791143604187",
+      "materialTitle": "수능 기출 코어 영어영역 영어독해(2027)(2028 수능대비)",
+      "publisher": "EBS한국교육방송공사",
+      "bytes": 49203
+    },
+    "IH-ENG-26476": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26476.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791175635494C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791175635494",
+      "materialTitle": "마더텅 수능기출문제집 영어 듣기(2027)(2028 수능대비)",
+      "publisher": "마더텅",
+      "bytes": 31859
+    },
+    "IH-ENG-26477": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26477.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791175801615C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791175801615",
+      "materialTitle": "자이스토리 영어 듣기실전 모의고사(2027)(2028 수능대비)",
+      "publisher": "수경출판사",
+      "bytes": 28160
+    },
+    "IH-ENG-26704": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26704.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788900495294C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788900495294",
+      "materialTitle": "특급기출 서술형 공략 중학 영어 3-1(윤정미)(2027)",
+      "publisher": "동아출판",
+      "bytes": 30694
+    },
+    "IH-ENG-26705": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26705.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788900495270C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788900495270",
+      "materialTitle": "특급기출 중학 영어 3-1 통합 중간+기말(윤정미)(2027)",
+      "publisher": "동아출판",
+      "bytes": 36548
+    },
+    "IH-ENG-26706": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-26706.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788900495331C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788900495331",
+      "materialTitle": "특급기출 중학 영어 3-1 중간+기말(이병민)(2027)",
+      "publisher": "동아출판",
+      "bytes": 37573
+    },
+    "IH-ENG-27067": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27067.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791173842115C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791173842115",
+      "materialTitle": "2028 남선우 영어학 Prime 음운/형태론",
+      "publisher": "",
+      "bytes": 47573
+    },
+    "IH-ENG-27068": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27068.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791173842122C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791173842122",
+      "materialTitle": "2028 중등영어 교사임용 대비 남선우 영어학 Prime 통사/의미론",
+      "publisher": "",
+      "bytes": 30675
+    },
+    "IH-ALADIN-9788968061646": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9788968061646.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202409/9788968061646C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788968061646",
+      "bytes": 58584,
+      "materialTitle": "Reading Q : Advanced 1",
+      "verifiedAt": "2026-12-20T08:53:59.615Z"
     }
   }
 }
