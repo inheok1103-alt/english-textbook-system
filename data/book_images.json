@@ -78633,6 +78633,36 @@
       "bytes": 58584,
       "materialTitle": "Reading Q : Advanced 1",
       "verifiedAt": "2026-12-20T08:53:59.615Z"
+    },
+    "IH-ENG-27526": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27526.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791129719386C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791129719386",
+      "materialTitle": "N회독 영어영역 고난도 독해 유형 180제(2027)(2028 수능대비)",
+      "publisher": "메가스터디북스",
+      "bytes": 31232
+    },
+    "IH-ENG-27695": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27695.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791176498739C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791176498739",
+      "materialTitle": "2027 앤드류 채 전공영어 멘토영어학",
+      "publisher": "박문각",
+      "bytes": 33766
+    },
+    "IH-ALADIN-9791129708533": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9791129708533.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9791129708533C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791129708533",
+      "bytes": 36155,
+      "materialTitle": "1일 1독해 마음 이야기 - 예비초~초등 2학년, 개정판",
+      "verifiedAt": "2026-12-24T05:37:38.812Z"
     }
   }
 }
