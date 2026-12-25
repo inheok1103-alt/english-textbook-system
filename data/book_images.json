@@ -78663,6 +78663,136 @@
       "bytes": 36155,
       "materialTitle": "1일 1독해 마음 이야기 - 예비초~초등 2학년, 개정판",
       "verifiedAt": "2026-12-24T05:37:38.812Z"
+    },
+    "IH-ENG-27920": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27920.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/025/131/02513187.jpg?udate=20181229",
+      "source": "KOBIC",
+      "isbn": "9788959950645",
+      "materialTitle": "돈키호테 (Grade 4,800words,영어 독해력 증강 프로그램,행복한 명작 읽기 34)",
+      "publisher": "다락원",
+      "bytes": 11345
+    },
+    "IH-ENG-27921": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27921.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/025/162/02516230.jpg?udate=20150715",
+      "source": "KOBIC",
+      "isbn": "9788959950980",
+      "materialTitle": "그리스 로마 신화 (Grade 4 800 words,영어 독해력 증강 프로그램,행복한 명작 읽기 40)",
+      "publisher": "다락원",
+      "bytes": 12114
+    },
+    "IH-ENG-27922": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27922.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/025/131/02513186.jpg?udate=20200701",
+      "source": "KOBIC",
+      "isbn": "9788959950676",
+      "materialTitle": "오 헨리 단편선 (Grade 4,800words,영어 독해력 증강 프로그램,행복한 명작 읽기 38)",
+      "publisher": "다락원",
+      "bytes": 10142
+    },
+    "IH-ENG-27923": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27923.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/018/756/01875619.jpg?udate=20181114",
+      "source": "KOBIC",
+      "isbn": "9788972557999",
+      "materialTitle": "성경 이야기 2 (영어 독해력 증강 프로그램, Grade 2)",
+      "publisher": "다락원",
+      "bytes": 20303
+    },
+    "IH-ENG-27924": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27924.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/001/507/00150706.jpg?udate=20181114",
+      "source": "KOBIC",
+      "isbn": "9788972559078",
+      "materialTitle": "톨스토이 단편선 (영어 독해력 증강 프로그램, Grade 3,600 words,행복한 명작 읽기 21)",
+      "publisher": "다락원",
+      "bytes": 49486
+    },
+    "IH-ENG-27925": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27925.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/001/507/00150705.jpg?udate=20181114",
+      "source": "KOBIC",
+      "isbn": "9788972559092",
+      "materialTitle": "비밀의 화원 (행복한 명작 읽기 23, 영어 독해력 증강 프로그램, Grade 3 600 words)",
+      "publisher": "다락원",
+      "bytes": 20370
+    },
+    "IH-ENG-27926": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27926.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/001/507/00150707.jpg?udate=20200701",
+      "source": "KOBIC",
+      "isbn": "9788972559085",
+      "materialTitle": "크리스마스 캐럴 (행복한 명작 읽기 22,영어 독해력 증강 프로그램, Grade 3 600words)",
+      "publisher": "다락원",
+      "bytes": 19607
+    },
+    "IH-ENG-27927": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27927.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/001/474/00147433.jpg?udate=20131222",
+      "source": "KOBIC",
+      "isbn": "9788972559030",
+      "materialTitle": "큰 바위 얼굴 (영어 독해력 증강 프로그램,Grade 2 450words,행복한 명작읽기 12)",
+      "publisher": "다락원",
+      "bytes": 18609
+    },
+    "IH-ENG-27928": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-27928.jpg",
+      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/001/474/00147429.jpg?udate=20131222",
+      "source": "KOBIC",
+      "isbn": "9788972558804",
+      "materialTitle": "크리스마스 이야기 (영어 독해력 증강 프로그램, 행복한 명작 읽기 3, Grade 1 350words)",
+      "publisher": "다락원",
+      "bytes": 20584
+    },
+    "IH-ENG-28225": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-28225.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202510/9788974571375C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788974571375",
+      "materialTitle": "영어회화 자신있게 말하세요",
+      "publisher": "키출판사",
+      "bytes": 45583
+    },
+    "IH-ENG-28226": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-28226.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202510/9788971761953C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788971761953",
+      "materialTitle": "로맨스 소설로 배우는 영어회화",
+      "publisher": "NE능률",
+      "bytes": 43444
+    },
+    "IH-ENG-28227": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-28227.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202510/9788981273118C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788981273118",
+      "materialTitle": "ENGLISH FOR HOTELIERS(호텔영어회화)(T:2포함)",
+      "publisher": "월드컴",
+      "bytes": 41953
+    },
+    "IH-ALADIN-9788927780656": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9788927780656.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202401/9788927780656C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788927780656",
+      "bytes": 25231,
+      "materialTitle": "Grammar plus Writing 2 - 최신개정판",
+      "verifiedAt": "2026-12-25T20:01:57.224Z"
     }
   }
 }
