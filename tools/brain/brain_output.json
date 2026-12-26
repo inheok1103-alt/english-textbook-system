@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-25T23:37:55.793Z",
-  "cycle": 946,
+  "at": "2026-12-26T03:52:46.265Z",
+  "cycle": 947,
   "tiers": [
     "routine"
   ],
   "health": {
-    "total": 10346,
+    "total": 10338,
     "coverPct": 98,
     "pricePct": 91,
-    "salesPoint": 8463,
+    "salesPoint": 8460,
     "foreign": 516,
     "needCover": 205
   }
