@@ -1,8 +1,9 @@
 {
-  "at": "2026-12-28T09:02:49.067Z",
-  "cycle": 956,
+  "at": "2026-12-28T20:28:53.663Z",
+  "cycle": 957,
   "tiers": [
-    "routine"
+    "routine",
+    "deep"
   ],
   "health": {
     "total": 10338,

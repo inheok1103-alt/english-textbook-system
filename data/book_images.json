@@ -78713,6 +78713,56 @@
       "bytes": 25231,
       "materialTitle": "Grammar plus Writing 2 - 최신개정판",
       "verifiedAt": "2026-12-25T20:01:57.224Z"
+    },
+    "IH-ENG-28400": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-28400.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791174672926C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791174672926",
+      "materialTitle": "혼공쌤의 초등 만화 영어 회화(상)",
+      "publisher": "길벗스쿨",
+      "bytes": 95449
+    },
+    "IH-ENG-28806": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-28806.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791156579298C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791156579298",
+      "materialTitle": "2028 해커스 편입영어 기출 보카",
+      "publisher": "해커스편입",
+      "bytes": 54385
+    },
+    "IH-ENG-28807": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-28807.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791156579250C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791156579250",
+      "materialTitle": "2028 해커스 편입영어 슈퍼 보카",
+      "publisher": "해커스편입",
+      "bytes": 67720
+    },
+    "IH-ENG-29015": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-29015.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791176496605C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791176496605",
+      "materialTitle": "New Build Up 박현수 영어교육론 1",
+      "publisher": "",
+      "bytes": 36472
+    },
+    "IH-ALADIN-9791129708564": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9791129708564.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9791129708564C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791129708564",
+      "bytes": 37115,
+      "materialTitle": "1일 1독해 세계 명작 - 예비초~초등 2학년, 개정판",
+      "verifiedAt": "2026-12-28T21:40:48.797Z"
     }
   }
 }
