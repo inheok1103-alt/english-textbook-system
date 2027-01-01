@@ -78253,6 +78253,66 @@
       "bytes": 37115,
       "materialTitle": "1일 1독해 세계 명작 - 예비초~초등 2학년, 개정판",
       "verifiedAt": "2026-12-28T21:40:48.797Z"
+    },
+    "IH-ENG-29226": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-29226.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791174672605C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791174672605",
+      "materialTitle": "기적의 영어리딩 6A with 서술형 영작",
+      "publisher": "길벗스쿨",
+      "bytes": 44145
+    },
+    "IH-ENG-29227": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-29227.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791174672612C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791174672612",
+      "materialTitle": "기적의 영어리딩 6B with 서술형 영작",
+      "publisher": "길벗스쿨",
+      "bytes": 47271
+    },
+    "IH-ENG-29565": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-29565.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791143605788C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791143605788",
+      "materialTitle": "EBS Grammar POWER 그래머 파워 고교 문법",
+      "publisher": "EBS한국교육방송공사",
+      "bytes": 36856
+    },
+    "IH-ENG-29609": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-29609.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9788965428688C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788965428688",
+      "materialTitle": "해커스 Updated 토플 보카(Hackers Updated TOEFL VOCA)",
+      "publisher": "해커스 어학연구소",
+      "bytes": 74465
+    },
+    "IH-ENG-29659": {
+      "status": "found",
+      "localPath": "covers/IH-ENG-29659.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202612/9791173842245C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9791173842245",
+      "materialTitle": "2028 중등영어 교사임용 대비 개념을 세우다! 이동걸 영어학 101 SYNTAX·PHONOLOGY",
+      "publisher": "",
+      "bytes": 32311
+    },
+    "IH-ALADIN-9788926152003": {
+      "status": "found",
+      "localPath": "covers/IH-ALADIN-9788926152003.jpg",
+      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202408/9788926152003C001.jpg",
+      "source": "KOBIC",
+      "isbn": "9788926152003",
+      "bytes": 54301,
+      "materialTitle": "나는 초등고학년 영문법이다 1 - 그림으로 이해하고 문장으로 완성하는 영문법, 개정판",
+      "verifiedAt": "2027-01-01T23:20:38.784Z"
     }
   }
 }
