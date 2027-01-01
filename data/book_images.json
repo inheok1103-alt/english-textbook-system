@@ -13687,36 +13687,6 @@
       "publisher": "다락원",
       "bytes": 31376
     },
-    "IH-ENG-1177": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1177.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791125334651C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791125334651",
-      "materialTitle": "중학영문법 총정리 모의고사 Level 3",
-      "publisher": "NE능률",
-      "bytes": 38134
-    },
-    "IH-ENG-1178": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1178.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791125334644C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791125334644",
-      "materialTitle": "중학영문법 총정리 모의고사 Level 2",
-      "publisher": "NE능률",
-      "bytes": 36787
-    },
-    "IH-ENG-1179": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1179.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791125334637C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791125334637",
-      "materialTitle": "중학영문법 총정리 모의고사 Level 1",
-      "publisher": "NE능률",
-      "bytes": 36512
-    },
     "IH-ENG-1180": {
       "status": "found",
       "localPath": "covers/IH-ENG-1180.jpg",
@@ -15637,26 +15607,6 @@
       "publisher": "EBS한국교육방송공사",
       "bytes": 36180
     },
-    "IH-ENG-1461": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1461.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791162403570C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791162403570",
-      "materialTitle": "자이스토리 고난도 영어 독해(2022)(2023 수능대비)",
-      "publisher": "수경출판사",
-      "bytes": 41159
-    },
-    "IH-ENG-1465": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1465.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791125337362C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791125337362",
-      "materialTitle": "수능만만 영어독해 기본 10+1회",
-      "publisher": "NE능률",
-      "bytes": 32947
-    },
     "IH-ENG-1468": {
       "status": "found",
       "localPath": "covers/IH-ENG-1468.jpg",
@@ -15696,26 +15646,6 @@
       "materialTitle": "내공 중학영어독해: 예비중2",
       "publisher": "다락원",
       "bytes": 40413
-    },
-    "IH-ENG-1476": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1476.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202312/9788927741374C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788927741374",
-      "materialTitle": "올리고 수능 영어 독해 실전 모의고사 12회(실력)",
-      "publisher": "다락원",
-      "bytes": 41181
-    },
-    "IH-ENG-1477": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1477.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202312/9788927741381C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788927741381",
-      "materialTitle": "올리고 수능 영어 독해 실전 모의고사 15회(완성)",
-      "publisher": "다락원",
-      "bytes": 38862
     },
     "IH-ENG-1483": {
       "status": "found",
@@ -16956,26 +16886,6 @@
       "materialTitle": "능률 초등영어 듣기모의고사 10회 4-1",
       "publisher": "NE능률",
       "bytes": 46506
-    },
-    "IH-ENG-1745": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1745.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202407/9791162403242C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791162403242",
-      "materialTitle": "자이스토리 초등 영어 듣기 평가 모의고사 3-2",
-      "publisher": "수경출판사",
-      "bytes": 49714
-    },
-    "IH-ENG-1746": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-1746.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202407/9791162403235C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791162403235",
-      "materialTitle": "자이스토리 초등 영어 듣기 평가 모의고사 3-1",
-      "publisher": "수경출판사",
-      "bytes": 49609
     },
     "IH-ENG-1789": {
       "status": "found",
@@ -19477,16 +19387,6 @@
       "materialTitle": "강성태의 저절로 영단어 1",
       "publisher": "미래엔 아이세움",
       "bytes": 71340
-    },
-    "IH-ENG-2321": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-2321.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202312/9788965424161C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788965424161",
-      "materialTitle": "해커스 보카 수능 완성 1800+: 수능 영단어",
-      "publisher": "해커스어학연구소",
-      "bytes": 44372
     },
     "IH-ENG-2322": {
       "status": "found",
@@ -24568,26 +24468,6 @@
       "publisher": "비상교육",
       "bytes": 46621
     },
-    "IH-ENG-3198": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3198.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791164139637C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791164139637",
-      "materialTitle": "파사쥬 고등 영어영역 25회 듣기 기본모의고사(2024)",
-      "publisher": "미래엔",
-      "bytes": 27298
-    },
-    "IH-ENG-3199": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3199.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791166096815C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791166096815",
-      "materialTitle": "지금필수 고등 영어영역 듣기 실전 모의고사 20회(2024)",
-      "publisher": "비상교육",
-      "bytes": 57205
-    },
     "IH-ENG-3200": {
       "status": "found",
       "localPath": "covers/IH-ENG-3200.jpg",
@@ -24627,26 +24507,6 @@
       "materialTitle": "531 Project(프로젝트) 고등 영어 빈칸추론 H(Hyper)(2024)",
       "publisher": "이투스북",
       "bytes": 26861
-    },
-    "IH-ENG-3210": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3210.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202207/9788954757393C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788954757393",
-      "materialTitle": "EBS 수능특강 연계 기출 고등 영어(2021)",
-      "publisher": "EBS한국교육방송공사",
-      "bytes": 17642
-    },
-    "IH-ENG-3217": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3217.jpg",
-      "imageUrl": "https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791129707024.jpg",
-      "source": "KOBIC",
-      "isbn": "9791129707024",
-      "materialTitle": "메가스터디 고등 영어영역 어법 수능 기출 분석서 3주 완성(2021)",
-      "publisher": "메가스터디북스",
-      "bytes": 25775
     },
     "IH-ENG-3231": {
       "status": "found",
@@ -25488,16 +25348,6 @@
       "publisher": "다락원",
       "bytes": 42200
     },
-    "IH-ENG-3484": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3484.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9788927780052C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788927780052",
-      "materialTitle": "맨처음 수능 영어 유형독해: 입문편",
-      "publisher": "다락원",
-      "bytes": 43551
-    },
     "IH-ENG-3491": {
       "status": "found",
       "localPath": "covers/IH-ENG-3491.jpg",
@@ -26238,46 +26088,6 @@
       "publisher": "메가스터디교육",
       "bytes": 41384
     },
-    "IH-ENG-3660": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3660.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9791156576242C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791156576242",
-      "materialTitle": "해커스 편입 영어 기출 독해 440제(유형편)",
-      "publisher": "해커스편입",
-      "bytes": 37539
-    },
-    "IH-ENG-3661": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3661.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9791156576259C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791156576259",
-      "materialTitle": "해커스 편입 영어 기출 독해 930제(주제편)",
-      "publisher": "해커스편입",
-      "bytes": 31301
-    },
-    "IH-ENG-3662": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3662.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202408/9791167220516C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791167220516",
-      "materialTitle": "2022 조태정 영어 루틴(Routine) 기출 문법/독해/어휘·생활영어",
-      "publisher": "메가스터디교육",
-      "bytes": 43696
-    },
-    "IH-ENG-3663": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3663.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202408/9791165260958C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791165260958",
-      "materialTitle": "예비 매3영 매일 3단계로 훈련하는 영어 수능독해(2021)",
-      "publisher": "키출판사",
-      "bytes": 43268
-    },
     "IH-ENG-3664": {
       "status": "found",
       "localPath": "covers/IH-ENG-3664.jpg",
@@ -26287,16 +26097,6 @@
       "materialTitle": "2022 해커스소방 김한나 영어 코드 그래머&구문독해",
       "publisher": "해커스소방",
       "bytes": 46193
-    },
-    "IH-ENG-3665": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3665.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791166624353C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791166624353",
-      "materialTitle": "2022 해커스소방 영어 김정연 영역별 기출문제집",
-      "publisher": "해커스소방",
-      "bytes": 48095
     },
     "IH-ENG-3666": {
       "status": "found",
@@ -26688,36 +26488,6 @@
       "publisher": "동아출판",
       "bytes": 23641
     },
-    "IH-ENG-3756": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3756.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9788900465464C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788900465464",
-      "materialTitle": "시험에 더 강해지는 보카클리어: 수능편",
-      "publisher": "동아출판",
-      "bytes": 22361
-    },
-    "IH-ENG-3757": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3757.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791166623318C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791166623318",
-      "materialTitle": "2021 해커스경찰 실전동형모의고사 영어2",
-      "publisher": "해커스경찰",
-      "bytes": 42951
-    },
-    "IH-ENG-3758": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3758.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791166620010C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791166620010",
-      "materialTitle": "2021 해커스경찰 영어1 실전동형모의고사",
-      "publisher": "해커스경찰",
-      "bytes": 42128
-    },
     "IH-ENG-3759": {
       "status": "found",
       "localPath": "covers/IH-ENG-3759.jpg",
@@ -26867,16 +26637,6 @@
       "materialTitle": "Allead English Grammar Form Use 2",
       "publisher": "미래엔",
       "bytes": 21067
-    },
-    "IH-ENG-3808": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-3808.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791125336310C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791125336310",
-      "materialTitle": "내신100신 기출 예상 문제집 High School English Reading & Writing(능률 양현권 외)(2024)",
-      "publisher": "NE능률",
-      "bytes": 45882
     },
     "IH-ENG-3809": {
       "status": "found",
@@ -29667,16 +29427,6 @@
       "materialTitle": "능률VOCA 숙어",
       "publisher": "NE능률",
       "bytes": 48249
-    },
-    "IH-ENG-4312": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-4312.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791125334668C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791125334668",
-      "materialTitle": "특급 수능ㆍEBS 기출 VOCA(2024)",
-      "publisher": "NE능률",
-      "bytes": 41928
     },
     "IH-ENG-4331": {
       "status": "found",
@@ -35317,36 +35067,6 @@
       "materialTitle": "2022 손재석 영어 독해 노트",
       "publisher": "미래가치",
       "bytes": 18464
-    },
-    "IH-ENG-5170": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-5170.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791197658204C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791197658204",
-      "materialTitle": "티오피 클래스 T.O.P CLASS 전국연합 학력평가 기출문제집 고등 영어 독해 실력(2022)",
-      "publisher": "아워클래스",
-      "bytes": 43695
-    },
-    "IH-ENG-5171": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-5171.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791197620591C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791197620591",
-      "materialTitle": "티오피 클래스 T.O.P CLASS 전국연합 학력평가 기출문제집 고등 영어 독해 기본(2022)",
-      "publisher": "아워클래스",
-      "bytes": 43633
-    },
-    "IH-ENG-5175": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-5175.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9791186608098C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791186608098",
-      "materialTitle": "수능X내신 고등 영어 독해: 기본 지식편",
-      "publisher": "타보름",
-      "bytes": 41406
     },
     "IH-ENG-5183": {
       "status": "found",
@@ -43838,16 +43558,6 @@
       "publisher": "꿈을담는틀",
       "bytes": 26450
     },
-    "IH-ENG-6515": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-6515.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9791191962000C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791191962000",
-      "materialTitle": "수능X내신 고등 영단어",
-      "publisher": "타보름",
-      "bytes": 37226
-    },
     "IH-ENG-6516": {
       "status": "found",
       "localPath": "covers/IH-ENG-6516.jpg",
@@ -52308,36 +52018,6 @@
       "publisher": "백점왕",
       "bytes": 37977
     },
-    "IH-ENG-7930": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-7930.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791190739665C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791190739665",
-      "materialTitle": "백점왕 중학 영어 2-2 기말고사 기출문제집(동아 윤정미)(2024)",
-      "publisher": "백점왕",
-      "bytes": 39081
-    },
-    "IH-ENG-7931": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-7931.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791190739573C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791190739573",
-      "materialTitle": "백점왕 중학 영어 3-2 중간고사 기출문제집(동아 윤정미)(2024)",
-      "publisher": "백점왕",
-      "bytes": 39764
-    },
-    "IH-ENG-7932": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-7932.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791190739566C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791190739566",
-      "materialTitle": "백점왕 중학 영어 2-2 중간고사 기출문제집(동아 윤정미)(2024)",
-      "publisher": "백점왕",
-      "bytes": 39734
-    },
     "IH-ENG-7942": {
       "status": "found",
       "localPath": "covers/IH-ENG-7942.jpg",
@@ -55198,36 +54878,6 @@
       "publisher": "좋은책",
       "bytes": 17611
     },
-    "IH-ENG-8423": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8423.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791191196368C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791191196368",
-      "materialTitle": "지피지기 백전백승 고등 영어 고1 최근 3개년 전국연합 학력평가(2022)",
-      "publisher": "한국교육평가원",
-      "bytes": 44343
-    },
-    "IH-ENG-8427": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8427.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791189120412C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791189120412",
-      "materialTitle": "올바른책 뉴수능 스타트 고등 영어 분석노트(2022 수능대비)",
-      "publisher": "올바른선생님",
-      "bytes": 45625
-    },
-    "IH-ENG-8429": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8429.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791187157403C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791187157403",
-      "materialTitle": "모자이크 EBS 변형문제 고등 영어(상) 432제 수능특강(2021)",
-      "publisher": "모자이크",
-      "bytes": 39157
-    },
     "IH-ENG-8431": {
       "status": "found",
       "localPath": "covers/IH-ENG-8431.jpg",
@@ -55237,46 +54887,6 @@
       "materialTitle": "닥공 Hero 고등 영어2 독해(2021)",
       "publisher": "아르샘",
       "bytes": 46865
-    },
-    "IH-ENG-8432": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8432.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791190676335C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791190676335",
-      "materialTitle": "적중선택 고등 영어영역 독해 수능모의고사 N제(2022)",
-      "publisher": "한국수능평가원",
-      "bytes": 43647
-    },
-    "IH-ENG-8433": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8433.jpg",
-      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/178/515/17851511.jpg?udate=20210129",
-      "source": "KOBIC",
-      "isbn": "9788959686711",
-      "materialTitle": "전국연합 3년간 모의고사 고등 영어 고1 (2024년 대비,이유있는 Choice,2021)",
-      "publisher": "중앙입시교육연구원",
-      "bytes": 28702
-    },
-    "IH-ENG-8434": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8434.jpg",
-      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/178/515/17851513.jpg?udate=20210129",
-      "source": "KOBIC",
-      "isbn": "9788959686759",
-      "materialTitle": "전국연합 3년간 모의고사 고등 영어 고3 (이유있는 Choice,2022년 대비,2021)",
-      "publisher": "중앙입시교육연구원",
-      "bytes": 27553
-    },
-    "IH-ENG-8435": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8435.jpg",
-      "imageUrl": "https://bookthumb-phinf.pstatic.net/cover/177/983/17798347.jpg?udate=20210813",
-      "source": "KOBIC",
-      "isbn": "9791166080241",
-      "materialTitle": "씨뮬 9th 기출 최신 1년간 모의고사 고등 영어 고2 (2021)",
-      "publisher": "골드교육",
-      "bytes": 40647
     },
     "IH-ENG-8457": {
       "status": "found",
@@ -55807,26 +55417,6 @@
       "materialTitle": "모비딕 수능영어 100제",
       "publisher": "모비딕영어연구소",
       "bytes": 21486
-    },
-    "IH-ENG-8642": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8642.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9791197542206C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791197542206",
-      "materialTitle": "뻔히 다보이는 수능영어기출: 2022학년도 대학수학능력시험 영어영역",
-      "publisher": "투블로(TOOBLO)",
-      "bytes": 24637
-    },
-    "IH-ENG-8648": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-8648.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791197265877C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791197265877",
-      "materialTitle": "특허받은 쌤의 수능영어 필수숙어",
-      "publisher": "YoonJean Pub.",
-      "bytes": 37974
     },
     "IH-ENG-8652": {
       "status": "found",
@@ -58047,26 +57637,6 @@
       "materialTitle": "글틀영어: 영문독해편",
       "publisher": "글틀",
       "bytes": 36965
-    },
-    "IH-ENG-9035": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-9035.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791189788551C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791189788551",
-      "materialTitle": "2022 이충권 영어 기출 300제 문법+독해+강의노트 세트",
-      "publisher": "제우스교육",
-      "bytes": 38733
-    },
-    "IH-ENG-9036": {
-      "status": "found",
-      "localPath": "covers/IH-ENG-9036.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9791189788544C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9791189788544",
-      "materialTitle": "2022 이충권 영어 기출 300제 독해편 100제+강의노트 세트",
-      "publisher": "제우스교육",
-      "bytes": 34784
     },
     "IH-ENG-9037": {
       "status": "found",
@@ -66664,16 +66234,6 @@
       "materialTitle": "해커스 토익 RC Reading(리딩) 기본서 - 최신기출경향 완벽 반영｜실전모의고사 4회분 [시험장에도 들고 가는 토익 RC 필수 어휘 & 단어암기 MP3 제공]",
       "verifiedAt": "2026-07-04T14:40:02.287Z"
     },
-    "IH-ALADIN-9788917238549": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788917238549.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202407/9788917238549C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788917238549",
-      "bytes": 50017,
-      "materialTitle": "ETS 토익 정기시험 기출문제집 1000 Vol. 3 Reading (리딩) - TOEIC 기출문제 한국 독점출간 / 문제집 + 해설집 + APP 모바일 학습 / 2022 대비 최신판",
-      "verifiedAt": "2026-07-04T14:40:12.196Z"
-    },
     "IH-ALADIN-9788965424772": {
       "status": "found",
       "localPath": "covers/IH-ALADIN-9788965424772.jpg",
@@ -66683,16 +66243,6 @@
       "bytes": 58065,
       "materialTitle": "해커스 토익 LC Listening(리스닝) 기본서 - 최신기출경향 완벽 반영｜실전모의고사 4회분 [시험장에도 들고 가는 토익 LC 필수 어휘 & 단어암기 MP3 제공]",
       "verifiedAt": "2026-07-04T14:40:15.630Z"
-    },
-    "IH-ALADIN-9788917238532": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788917238532.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202408/9788917238532C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788917238532",
-      "bytes": 49161,
-      "materialTitle": "ETS 토익 정기시험 기출문제집 1000 Vol. 3 Listening (리스닝) - TOEIC 기출문제 한국 독점출간 / 문제집 + 해설집 + ETS 성우 음원 MP3 파일 + APP 모바일 학습 / 2022 대비 최신판",
-      "verifiedAt": "2026-07-04T14:40:19.060Z"
     },
     "IH-ALADIN-9788968062254": {
       "status": "found",
@@ -66864,16 +66414,6 @@
       "materialTitle": "어법끝 Start - 수능ㆍ내신 어법의 시작",
       "verifiedAt": "2026-07-04T14:41:50.849Z"
     },
-    "IH-ALADIN-9788917238587": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788917238587.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202311/9788917238587C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788917238587",
-      "bytes": 33644,
-      "materialTitle": "ETS 토익 정기시험 기출입문서 LC 리스닝 - TOEIC 기출문제 한국 독점출간 / 본책 + 해설집 + 무료 동영상 강의(QR코드) + ETS 성우 음원 MP3 파일 + 단어장 파일/MP3 + 온라인 모의고사 + APP 모바일 학습 / 2022 대비 최신판",
-      "verifiedAt": "2026-07-04T14:41:58.258Z"
-    },
     "IH-ALADIN-9771976770006": {
       "status": "found",
       "localPath": "covers/IH-ALADIN-9771976770006.jpg",
@@ -66913,16 +66453,6 @@
       "bytes": 49548,
       "materialTitle": "2027 공단기 심슨 보카",
       "verifiedAt": "2026-07-04T14:42:11.918Z"
-    },
-    "IH-ALADIN-9788917238594": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788917238594.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202408/9788917238594C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788917238594",
-      "bytes": 40251,
-      "materialTitle": "ETS 토익 정기시험 기출입문서 RC 리딩 - TOEIC 기출문제 한국 독점출간/ 본책 + 해설집 + 무료 동영상 강의(QR 코드) +  \n단어장 파일/ MP3 + 온라인 모의고사 + APP 모바일 학습  / 2022 대비 최신판",
-      "verifiedAt": "2026-07-04T14:42:15.148Z"
     },
     "IH-ALADIN-9788965420286": {
       "status": "found",
@@ -67254,16 +66784,6 @@
       "materialTitle": "해커스 텝스 리딩 (TEPS Reading) - 텝스 실전모의고사 2회분 제공 | 본 교재 동영상강의 무료",
       "verifiedAt": "2026-07-04T14:44:27.808Z"
     },
-    "IH-ALADIN-9788917238600": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788917238600.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202407/9788917238600C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788917238600",
-      "bytes": 42345,
-      "materialTitle": "ETS 토익 정기시험 기출종합서 LC 리스닝 - TOEIC 기출문제 한국 독점출간 / 본책 + 해설집 + ETS 성우 음원 MP3 파일 + 무료 동영상 강의(QR코드)+ 온라인 모의고사 + 단어 테스트지 + APP 모바일 학습 / 2022 대비 최신판",
-      "verifiedAt": "2026-07-04T14:44:34.554Z"
-    },
     "IH-ALADIN-9791169666053": {
       "status": "found",
       "localPath": "covers/IH-ALADIN-9791169666053.jpg",
@@ -67393,16 +66913,6 @@
       "bytes": 47376,
       "materialTitle": "Reading Expert 3 - A 5-level Reading Course for EFL Readers",
       "verifiedAt": "2026-07-04T14:45:24.258Z"
-    },
-    "IH-ALADIN-9788917238617": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788917238617.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202407/9788917238617C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788917238617",
-      "bytes": 42576,
-      "materialTitle": "ETS 토익 정기시험 기출종합서 RC 리딩 - TOEIC 기출문제 한국 독점출간 / 본책 + 해설집 + 단어 테스트지 + 온라인 모의고사 + \n무료 동영상 강의(QR코드) + APP 모바일 학습 / 2022 대비 최신판",
-      "verifiedAt": "2026-07-04T14:45:27.685Z"
     },
     "IH-ALADIN-9791161509228": {
       "status": "found",
@@ -67553,16 +67063,6 @@
       "bytes": 36265,
       "materialTitle": "1316 Grammar Level 1 - 기초부터 내신까지 중학 영문법 완성",
       "verifiedAt": "2026-07-04T14:46:25.860Z"
-    },
-    "IH-ALADIN-9788954756709": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788954756709.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202408/9788954756709C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788954756709",
-      "bytes": 36678,
-      "materialTitle": "EBS 수능연계 기출 Vaccine VOCA 2200 (2026년용) - 휴대용 포켓 단어장 제공",
-      "verifiedAt": "2026-07-04T14:46:29.102Z"
     },
     "IH-ALADIN-9791169664943": {
       "status": "found",
@@ -76753,16 +76253,6 @@
       "bytes": 58126,
       "materialTitle": "미국교과서 읽는 리딩 Basic 3 (교재 + 워크북) - 중.고등학생용(중급과정)",
       "verifiedAt": "2026-09-07T03:40:54.002Z"
-    },
-    "IH-ALADIN-9788954760089": {
-      "status": "found",
-      "localPath": "covers/IH-ALADIN-9788954760089.jpg",
-      "imageUrl": "https://www.kobic.net/bookImage/book/coverImg/202406/9788954760089C001.jpg",
-      "source": "KOBIC",
-      "isbn": "9788954760089",
-      "bytes": 34607,
-      "materialTitle": "EBS 정승익의 수능 개념 잡는 대박구문 - 정승익 강사 직접 집필, 강의",
-      "verifiedAt": "2026-09-07T03:41:00.766Z"
     },
     "IH-ENG-16860": {
       "status": "found",
