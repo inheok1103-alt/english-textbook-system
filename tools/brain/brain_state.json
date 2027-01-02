@@ -1,9 +1,9 @@
 {
-  "cycle": 970,
-  "enrichCursor": 648,
+  "cycle": 971,
+  "enrichCursor": 1023,
   "lastHarvestCycle": 969,
   "lastDeepCycle": 969,
-  "at": "2027-01-02T02:20:17.326Z",
+  "at": "2027-01-02T10:58:48.870Z",
   "errSeen": 5,
   "lastInsightCycle": 939,
   "lastReport": [
